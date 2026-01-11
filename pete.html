@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Pete The Iguana - Vivarium Planning Tools</title>
+
+	<style>
+
+	a {
+		color: #9ACD32;
+		text-decoration: underline;
+	}
+
+	a:hover {
+		color: #2a5a3a;
+	}
+
+	body {
+		background-color: #f9f9f9;
+	}
+
+	.pete-icon {
+		width: 23px;
+		height: 23px;
+		vertical-align: middle;
+		margin-right: 8px;
+	}
+
+    .site-badge {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 0.9em;
+    color: #3F3F4E;
+    font-family: monospace;
+    z-index: 1000;
+    }
+
+    .search-bar {
+    	margin: 20px;
+    	display: flex;
+    	padding-bottom: 5px;
+    	padding-top: 5px;
+    }
+
+    .search-bar input {
+    	flex: 1;
+    	padding: 10px 15px;
+    	border: 2px solid #9ACD32;
+    	border-radius: 5px 0 0 5px;
+    	font-size: 1em;
+    }
+
+    .search-bar button {
+    	padding: 10px 20px;
+    	background: #9ACD32;
+    	color: white;
+    	border: 2px solid #9ACD32;
+    	border-radius: 0 5px 5px 0;
+    	cursor: pointer;
+    }
+
+    .sidebar {
+    	width: 200px;
+    	position: fixed;
+    	height: 100vh;
+    	left: 0;
+    	top: 0;
+    	background: #f0f0f0;
+    	overflow-y: auto;
+    	padding: 20px 0;
+    	border-right: 2px solid #ffdf00;
+    }
+
+    .sidebar h3 {
+    	padding-left: 15px;
+    	margin-top: 25px;
+    	margin-bottom: 10px;
+    	color: #2a5a3a;
+    }
+
+    .sidebar a {
+    	display: block;
+    	padding: 8px 15px;
+    	margin: 2px 0;
+    	text-decoration: none;
+    }
+
+    .dropdown {
+    	position: relative;
+    }
+
+    .dropdown-btn {
+    	cursor: pointer;
+    	margin: 0;
+    	padding: 10px 15px;
+    }
+
+    .dropdown-btn::after {
+    	content: "▼";
+    	font-size: 0.8em;
+    	color: #9ACD32;
+    }
+
+    .dropdown-menu {
+    	display: none;
+    	padding-left: 20px;
+    	background: #f8f8f8;
+    }
+
+    .dropdown-menu a {
+    	display: block;
+    	padding: 8px 15px;
+    	color: #3F3F4E;
+    	text-decoration: none;
+    	border-left: 3px solid transparent;
+    }
+    
+    .dropdown-menu a:hover {
+    	border-left-color: #9ACD32;
+    	background: #f0f0f0;
+    	padding-left: 30px;
+    }
+
+    .dropdown:hover .dropdown-menu {
+    	display: block;
+    }
+
+
+    .content {
+    	margin-left: 200px;
+    }
+
+
+	.header {
+		border-top: 2px solid #9ACD32;
+		border-bottom: 2px solid #3F3F4E;
+		padding-top: 12px;
+		padding-bottom: 15px;
+		padding-left: 20px;
+		text-align: left;
+
+    }
+
+    .pete-photo {
+    	width: 23px;
+    	height: 23px;
+    	padding-bottom: 20px;
+    	left: 20px;
+    	display: inline-block;
+    }
+
+    .header h1 {
+    	font-size: 2.5em;
+    	color: #3F3F4E;
+    	margin: 0;
+    }
+
+    .header p {
+    	font-size: 1.5em;
+    	margin: 10px 0 0 0;
+    	color: #3F3F4E;
+    	line-height: 1.7;
+    }
+
+    </style>
+
+
+</head>
+<body>
+
+<nav class="sidebar">
+	<div class="profile-btn">
+	<h3 style="font-weight: 900;">Profile</h3>
+    </div>
+	<h3>Tools</h3>
+	<div class="dropdown">
+		<a href="#" class="dropdown-btn"><img src="notpete.png" class="pete-icon">Calculators</span></a>
+		<div class="dropdown-menu">
+			<a href="volume.html">Volume Calculators
+			</a>
+			<a href="heat.html">Heat Calculators
+			</a>
+			<a href="uvb.html">UVB Calculators
+			</a>
+		</div>
+	</div>
+	<a href="#"><img src="notpete.png" class="pete-icon"> 3D Planner</a>
+
+	<h3>Community</h3>
+	<a href="gallery.html"><img src="notpete.png" class="pete-icon">Gallery</a>
+	<a href="posts.html"><img src="notpete.png" class="pete-icon">Community Board</a>
+	<a href="suggestions.html"><img src="notpete.png" class="pete-icon">Suggestions</a>
+
+	<h3>Project</h3>
+	<a href="roadmap.html"><img src="notpete.png" class="pete-icon">Roadmap</a>
+	<a href="about.html"><img src="notpete.png" class="pete-icon">About</a>
+	<a href="github.com"><img src="notpete.png" class="pete-icon">Github</a>
+	<a href="donate.html"><img src="notpete.png" class="pete-icon">Donate</a>
+
+</nav>
+<div class="content">
+	<div class="site-badge">
+         <img src="notpete.png" alt="Not Pete the Iguana(temporary photo by Keizo Mori/UPI)" class="pete-photo">
+    </div>
+    <div class="search-bar">
+    	<input type="text" placeholder="Search tools, posts, guides..."><button>⌕</button>
+    </div>
+    
+    <div class="header">
+	    <h1>PeteTheIguana.com</h1>
+	    <p>Build your enclosure!</p>
+    </div>
+   
+	<main>
+
+
+	</main>
+</div>
+</body>
+</html>
